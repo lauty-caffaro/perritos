@@ -1,0 +1,43 @@
+.contenedor-tarjetas{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    background-color: rgb(184, 65, 65);
+    gap: 20px;
+    margin: 10px;
+    padding: 20px;
+    
+}
+
+.tarjeta{
+    background-color: rgb(32, 165, 121);
+    box-shadow: 0px;
+    width: 280px;
+    border-radius: 10px;
+
+
+}
+.tarjeta-datos{
+
+    background-color: rgb(95, 95, 179);
+    display: flex;
+    flex-direction:column;
+    padding: 10px ;
+}
+
+.tarjeta-datos h3{
+    color: rgb(156, 139, 116);
+    font-size: 20px;
+    margin: 0%;
+}
+
+
+.tarjeta img{
+    width: 100%;
+    height: 200px;
+    border-radius: 2%;
+
+    
+}
